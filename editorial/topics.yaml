@@ -280,7 +280,7 @@ topics:
     category: 繼承實務
     keyword: 限定繼承 遺產清冊
     intent: 怕繼承到債務，想了解清冊陳報
-    status: open
+    status: done
   - slug: holographic-will-requirements
     title_hint: 自書遺囑怎麼寫才有效？少一項就整份無效
     category: 繼承實務
