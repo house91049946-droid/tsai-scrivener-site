@@ -262,7 +262,7 @@ topics:
     category: 繼承實務
     keyword: 公同共有 分別共有 差別
     intent: 繼承後權狀寫公同共有，不懂和分別共有的差異
-    status: open
+    status: done
   - slug: building-on-co-owned-land
     title_hint: 共有土地上蓋了房子，分割後地上物怎麼辦
     category: 繼承實務
