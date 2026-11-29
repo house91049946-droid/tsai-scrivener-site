@@ -286,7 +286,7 @@ topics:
     category: 繼承實務
     keyword: 自書遺囑 要件
     intent: 想自己寫遺囑，怕格式錯誤
-    status: open
+    status: done
   - slug: notarized-vs-holographic-will
     title_hint: 公證遺囑和自書遺囑差在哪？哪一種比較保險
     category: 繼承實務
