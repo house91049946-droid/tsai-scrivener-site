@@ -394,7 +394,7 @@ topics:
     category: 買賣過戶
     keyword: 履約保證 價金信託
     intent: 擔心付了錢拿不到房子
-    status: open
+    status: done
   - slug: name-borrowing-registration-risk
     title_hint: 借名登記的風險：房子掛別人名下，出事拿得回來嗎
     category: 買賣過戶
