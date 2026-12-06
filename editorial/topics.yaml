@@ -304,7 +304,7 @@ topics:
     category: 繼承實務
     keyword: 養子女 繼子女 繼承權
     intent: 再婚或收養家庭確認繼承人範圍
-    status: open
+    status: done
   - slug: overseas-heir-registration
     title_hint: 繼承人住國外，繼承登記文件怎麼準備
     category: 繼承實務
