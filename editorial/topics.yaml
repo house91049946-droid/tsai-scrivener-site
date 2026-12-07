@@ -292,7 +292,7 @@ topics:
     category: 繼承實務
     keyword: 公證遺囑 自書遺囑
     intent: 選擇遺囑方式
-    status: open
+    status: done
   - slug: representation-inheritance
     title_hint: 子女比父母早過世，孫子還能繼承嗎（代位繼承）
     category: 繼承實務
