@@ -268,7 +268,7 @@ topics:
     category: 繼承實務
     keyword: 共有土地 地上物 分割
     intent: 共有地上有房屋，擔心分割後要拆或付租金
-    status: open
+    status: done
   - slug: renounce-inheritance-steps
     title_hint: 拋棄繼承怎麼辦？3個月期限、文件與費用
     category: 繼承實務
