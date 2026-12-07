@@ -298,7 +298,7 @@ topics:
     category: 繼承實務
     keyword: 代位繼承
     intent: 家族中有人先過世，確認孫輩繼承權
-    status: open
+    status: done
   - slug: adopted-step-child-inheritance
     title_hint: 養子女、繼子女有沒有繼承權
     category: 繼承實務
