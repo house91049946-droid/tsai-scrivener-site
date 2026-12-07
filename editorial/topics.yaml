@@ -400,7 +400,7 @@ topics:
     category: 買賣過戶
     keyword: 借名登記 風險
     intent: 把房子登記在親友名下
-    status: open
+    status: done
   - slug: divorce-house-transfer
     title_hint: 離婚時房子過戶：剩餘財產分配和贈與的稅差很多
     category: 贈與節稅
