@@ -406,7 +406,7 @@ topics:
     category: 贈與節稅
     keyword: 離婚 房子過戶 剩餘財產分配
     intent: 離婚要把房子過給對方
-    status: open
+    status: done
   - slug: land-registry-alert-service
     title_hint: 地籍異動即時通：防止房子被偷賣
     category: 買賣過戶
