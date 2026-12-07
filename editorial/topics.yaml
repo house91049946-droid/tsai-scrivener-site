@@ -412,7 +412,7 @@ topics:
     category: 買賣過戶
     keyword: 地籍異動即時通
     intent: 擔心長輩房子被盜賣或假冒
-    status: open
+    status: done
   - slug: private-loan-mortgage
     title_hint: 私人借款設定抵押權，債權人要注意什麼
     category: 抵押設定
