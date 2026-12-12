@@ -322,7 +322,7 @@ topics:
     category: 繼承實務
     keyword: 失智 繼承 監護宣告
     intent: 繼承人無法自己簽名蓋章
-    status: open
+    status: done
   - slug: deceased-bank-deposit
     title_hint: 長輩過世，銀行存款怎麼領出來
     category: 繼承實務
