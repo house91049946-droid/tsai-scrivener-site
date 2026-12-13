@@ -328,7 +328,7 @@ topics:
     category: 繼承實務
     keyword: 過世 存款 提領
     intent: 家屬要處理被繼承人的銀行帳戶
-    status: open
+    status: done
   - slug: inherited-house-tax-name-change
     title_hint: 繼承房子後，房屋稅和地價稅要記得改名
     category: 稅務
