@@ -358,7 +358,7 @@ topics:
     category: 繼承實務
     keyword: 繼承人 不蓋章 登記
     intent: 有人不配合，登記辦不下去
-    status: open
+    status: done
   - slug: no-heir-estate-administrator
     title_hint: 沒有繼承人的遺產會歸誰？遺產管理人怎麼選
     category: 繼承實務
