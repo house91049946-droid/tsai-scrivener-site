@@ -340,7 +340,7 @@ topics:
     category: 繼承實務
     keyword: 保證人 過世 繼承
     intent: 擔心繼承到保證債務
-    status: open
+    status: done
   - slug: sell-before-inheritance-registration
     title_hint: 還沒辦繼承登記，房子可以先賣嗎
     category: 買賣過戶
