@@ -352,7 +352,7 @@ topics:
     category: 繼承實務
     keyword: 遺產分割協議書 範本
     intent: 繼承人談好怎麼分，要寫成協議書
-    status: open
+    status: done
   - slug: heir-refuses-to-sign
     title_hint: 有繼承人不蓋章，其他人怎麼辦繼承登記
     category: 繼承實務
