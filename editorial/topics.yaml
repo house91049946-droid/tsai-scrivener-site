@@ -418,7 +418,7 @@ topics:
     category: 抵押設定
     keyword: 私人借款 抵押權設定
     intent: 借錢給別人想用房子擔保
-    status: open
+    status: done
   - slug: landlocked-right-of-way
     title_hint: 袋地通行權：土地沒有路可以出去怎麼辦
     category: 買賣過戶
