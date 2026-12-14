@@ -310,7 +310,7 @@ topics:
     category: 繼承實務
     keyword: 繼承人 國外 授權書
     intent: 有繼承人在海外無法回台
-    status: open
+    status: done
   - slug: minor-heir-special-agent
     title_hint: 繼承人是未成年，遺產分割要選特別代理人
     category: 繼承實務
