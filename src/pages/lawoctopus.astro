@@ -1,0 +1,123 @@
+---
+// src/pages/lawoctopus.astro — 介紹主筆蔡峻豪建置的「法律八爪魚」（免費判決法規查詢）
+import Base from '../layouts/Base.astro';
+import PageBanner from '../components/PageBanner.astro';
+
+const O = 'https://lawoctopus.tw';
+const coverage = [
+  ['司法院裁判書', '約 2,251 萬則', '1996 年至 2026 年 7 月，各級法院民事、刑事、行政判決與裁定，每月更新'],
+  ['法律與法規命令', '約 22 萬條', '全國法規資料庫，含已廢止法規，另有立法沿革與立法理由'],
+  ['財政部稅務函釋', '約 3.2 萬則', '遺產稅、贈與稅、土地增值稅、房地合一稅等各稅目解釋函令'],
+  ['內政部地政函釋', '約 4,400 則', '土地登記、地價、地用的解釋函令'],
+  ['大法官解釋、憲法法庭判決', '829 件', '大法官解釋 803 號、憲法法庭判決 26 件'],
+];
+const entries = [
+  { h: '法條白話與判決見解', p: '民法、民事訴訟法逐條整理白話說明，並附法院怎麼適用這一條。本站專欄的法條連結，就是連到這裡。', href: `${O}/law/民法-1138`, go: '例：民法第1138條 繼承順序' },
+  { h: '網頁版直接問判決', p: '用一般說話的方式描述爭點，查相關判決與出處，不用先學檢索語法。', href: `${O}/ask`, go: '開始查判決' },
+  { h: '給地政士', p: '借名登記、繼承、稅務爭議，函釋和判決一次查齊。', href: `${O}/for-scrivener`, go: '地政士怎麼用' },
+  { h: '給房仲', p: '客人問「這樣會不會被告」時，先看法院過去怎麼判。', href: `${O}/for-realestate`, go: '房仲怎麼用' },
+];
+const topics = [
+  ['借名登記，稅務上會遇到什麼？', `${O}/topic-jieming`],
+  ['遺產稅打行政訴訟，納稅人勝率有多低？', `${O}/topic-estate-tax-litigation`],
+  ['房地合一稅被補稅，打行政訴訟贏得了嗎？', `${O}/topic-house-land-tax-litigation`],
+  ['拆屋還地訴訟，地主勝訴率多少？', `${O}/topic-demolish-return-stats`],
+  ['仲介告屋主或買方要服務費，勝訴率只有一半？', `${O}/topic-broker-fee-stats`],
+  ['欠管理費被管委會告，幾乎都會輸嗎？', `${O}/topic-hoa-fee-stats`],
+  ['預售屋逾期交屋，買方告建商通常拿得到賠償嗎？', `${O}/topic-late-delivery-stats`],
+];
+const qa = [
+  ['法律八爪魚是什麼？', '法律八爪魚（lawoctopus.tw）是中友地政士事務所地政士蔡峻豪（桃貴）建置的免費法律資料查詢服務，把台灣的判決、法規、行政函釋集中在同一個入口查詢，每筆結果都附字號與原始出處。'],
+  ['要收費嗎？', '不用。法律八爪魚免費開放，資料全部來自司法院、全國法規資料庫、財政部、內政部等政府公開資料。'],
+  ['可以接上 ChatGPT、Claude 這類聊天助理嗎？', '可以。法律八爪魚提供 MCP 連接方式，接上之後，聊天助理回答法律問題前會先查判決與法條原文，並附上出處讓你自己核對。設定方式見法律八爪魚官網。'],
+  ['查到的結果可以直接當法律意見嗎？', '不行。法律八爪魚只做檢索與調閱原文，個案怎麼處理仍要看完整事實。遺產稅、贈與稅、繼承登記的個案，可以直接聯絡本所討論。'],
+  ['跟中友地政士事務所是什麼關係？', '法律八爪魚由本所蔡峻豪地政士建置與營運。本站專欄引用民法條文時，會連到法律八爪魚的法條白話頁，方便讀者看到法院實際怎麼判。'],
+];
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'WebPage', '@id': 'https://zoyoland.com/lawoctopus/#page',
+    url: 'https://zoyoland.com/lawoctopus/', name: '法律八爪魚：免費查判決、法規與函釋',
+    about: { '@type': 'WebSite', name: '法律八爪魚', alternateName: 'LawOctopus', url: `${O}/`, isAccessibleForFree: true,
+      creator: { '@id': 'https://zoyoland.com/about/#tsai-chunhao' } },
+    author: { '@id': 'https://zoyoland.com/about/#tsai-chunhao' },
+    publisher: { '@id': 'https://zoyoland.com/#organization' },
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: qa.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  },
+];
+---
+<Base title="法律八爪魚｜免費查判決、法規與函釋｜中友地政士事務所" description="法律八爪魚是中友地政士事務所地政士蔡峻豪（桃貴）建置的免費法律資料查詢：2,200 萬則判決、法規、稅務與地政函釋，每筆附出處。" schema={schema}>
+  <PageBanner title="法律八爪魚" sub="LAW OCTOPUS" img="/photo/svc-plan.webp" />
+  <main class="wrap lo">
+    <p class="crumb"><a href="/">首頁</a> / 法律八爪魚</p>
+    <h1 class="page-title">法律八爪魚：免費查判決、法規與函釋</h1>
+    <p class="lead">法律八爪魚是本所地政士<a href="/about/">蔡峻豪（桃貴）</a>建置的免費查詢服務。台灣的判決、法規和行政函釋分散在司法院、各部會好幾個網站，八爪魚把它們集中到同一個入口，每一筆結果都附字號和原始出處，讓你自己核對。</p>
+    <p><a class="btn" href={`${O}/`} target="_blank" rel="noopener">前往法律八爪魚 →</a></p>
+
+    <section>
+      <h2>為什麼做這個</h2>
+      <p>處理遺產稅、繼承、借名登記的案子時，最花時間的常常不是法律本身，而是找資料：同一個問題，法院怎麼判、國稅局怎麼解釋、條文什麼時候修過，要跨好幾個系統才拼得完整。蔡峻豪地政士曾在醫學研究所受研究訓練，相信法律見解也可以用大量判決來檢驗，而不是只靠個案印象，所以把資料整理起來，免費開放。詳見<a href={`${O}/about`} target="_blank" rel="noopener">站長的話</a>。</p>
+    </section>
+
+    <section>
+      <h2>查得到什麼</h2>
+      <table>
+        <thead><tr><th>資料</th><th>數量</th><th>說明</th></tr></thead>
+        <tbody>{coverage.map(([a, b, c]) => <tr><td>{a}</td><td class="n">{b}</td><td>{c}</td></tr>)}</tbody>
+      </table>
+      <p class="src">數字為法律八爪魚 2026-11-14 盤點；資料來源：司法院裁判書、全國法規資料庫、財政部、內政部等政府公開資料。</p>
+    </section>
+
+    <section>
+      <h2>怎麼用</h2>
+      <div class="grid">
+        {entries.map((e) => (
+          <a class="card" href={e.href} target="_blank" rel="noopener">
+            <h3>{e.h}</h3><p>{e.p}</p><span class="go">{e.go} →</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section>
+      <h2>判決統計專題</h2>
+      <p>以大量判決統計勝敗比例與常見爭點，跟本站專欄主題相關的有：</p>
+      <ul class="topics">{topics.map(([t, u]) => <li><a href={u} target="_blank" rel="noopener">{t}</a></li>)}</ul>
+    </section>
+
+    <section class="faq">
+      <h2>常見問題</h2>
+      {qa.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}
+    </section>
+
+    <p class="tail">個案想找人一起看？<a href="/contact/">聯絡中友地政士事務所</a>，或先看<a href="/posts/">專欄文章</a>。</p>
+  </main>
+</Base>
+<style>
+.lo{max-width:860px; padding-bottom:40px}
+.lo section{margin-top:40px}
+.lo h2{font-size:18px; color:var(--blue); letter-spacing:.1em; margin-bottom:12px; padding-bottom:8px; border-bottom:2px solid var(--blue)}
+.lo p{font-size:15px; line-height:2}
+.lo a{color:var(--blue)}
+.lead{color:var(--text)}
+.btn{display:inline-block; padding:10px 22px; background:var(--blue); color:#fff !important; text-decoration:none; font-weight:700; border-radius:4px}
+table{width:100%; border-collapse:collapse; font-size:14.5px}
+th,td{border-bottom:1px solid var(--line); padding:10px 8px; text-align:left; vertical-align:top}
+th{color:var(--sub); font-weight:500}
+td.n{white-space:nowrap; font-weight:700}
+.src{font-size:13px !important; color:var(--sub)}
+.grid{display:grid; grid-template-columns:repeat(2,1fr); gap:20px}
+.card{display:grid; gap:6px; padding:18px; border:1px solid var(--line); text-decoration:none; color:inherit !important}
+.card:hover{border-color:var(--blue)}
+.card h3{font-size:17px; font-weight:700; margin:0}
+.card p{font-size:14px !important; margin:0}
+.card .go{font-size:13px; color:var(--blue)}
+.topics{line-height:2.2; font-size:15px}
+.faq details{border-bottom:1px solid var(--line); padding:12px 4px}
+.faq summary{cursor:pointer; font-weight:700}
+.faq details p{margin:8px 0 0}
+.tail{margin-top:40px; color:var(--sub)}
+@media (max-width:700px){ .grid{grid-template-columns:1fr} }
+</style>

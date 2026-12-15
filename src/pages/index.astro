@@ -174,10 +174,16 @@ const faq = {
           <a class="lrow reveal" href="/about/"><h3 class="en">Company<small>關於本所</small></h3><p>我們是怎樣的代書世家、用什麼態度做事，也歡迎認識我們。</p><span class="more en">View more <i class="pill">→</i></span></a>
           <a class="lrow reveal" href="/fees/"><h3 class="en">Price<small>收費標準</small></h3><p>委任前先報價，白紙黑字寫在委任書上，沒有事後加價。</p><span class="more en">View more <i class="pill">→</i></span></a>
         </div>
-        <a class="sim reveal" href="/tools/">
-          <img src="/photo/svc-estate.webp" alt="" width="900" height="505" loading="lazy" />
-          <span class="sim-in"><b class="en">Simulator</b><span>遺產稅、贈與稅、房地合一稅、土地增值稅，四種稅線上試算，輸入金額馬上看稅額。</span><i class="pill">→</i></span>
-        </a>
+        <div class="sims">
+          <a class="sim reveal" href="/tools/">
+            <img src="/photo/svc-estate.webp" alt="" width="900" height="505" loading="lazy" />
+            <span class="sim-in"><b class="en">Simulator</b><span>遺產稅、贈與稅、房地合一稅、土地增值稅，四種稅線上試算，輸入金額馬上看稅額。</span><i class="pill">→</i></span>
+          </a>
+          <a class="sim reveal" href="/lawoctopus/">
+            <img src="/photo/svc-plan.webp" alt="" width="900" height="505" loading="lazy" />
+            <span class="sim-in"><b class="en">Law Octopus</b><span>法律八爪魚：本所地政士建置的免費查詢，2,200 萬則判決、法規與稅務函釋，每筆附出處。</span><i class="pill">→</i></span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -316,7 +322,8 @@ const faq = {
 .lrow h3 small::before{content:""; width:12px; height:1px; background:var(--sub)}
 .lrow p{font-size:14px; line-height:2.2}
 .more{display:flex; justify-content:flex-end; align-items:center; gap:10px; font-size:13px; margin-top:6px}
-.sim{position:relative; display:block; overflow:hidden; min-height:420px; color:#fff; text-decoration:none}
+.sims{display:grid; gap:clamp(16px,2vw,24px)}
+.sim{position:relative; display:block; overflow:hidden; min-height:260px; color:#fff; text-decoration:none}
 .sim img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform 1.2s cubic-bezier(.19,1,.22,1)}
 .sim:hover img{transform:scale(1.05)}
 .sim::after{content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(0,0,0,.6),rgba(0,0,0,.1))}
