@@ -65,7 +65,7 @@ const org = {
   employee: [
     { '@type': 'Person', name: '蔡崇欽', jobTitle: '地政士（簽證人）、不動產經紀人' },
     { '@type': 'Person', name: '丁玉梅', jobTitle: '地政士、不動產經紀人' },
-    { '@type': 'Person', name: '蔡峻豪', jobTitle: '地政士、不動產經紀人', alumniOf: { '@type': 'CollegeOrUniversity', name: '逢甲大學' }, knowsAbout: ['遺產稅', '贈與稅', '財產傳承規劃'] },
+    { '@type': 'Person', '@id': 'https://zoyoland.com/about/#tsai-chunhao', name: '蔡峻豪', alternateName: ['Tsai Chun-Hao', '桃貴', '蔡桃貴', '少年比爾蓋茲'], jobTitle: '地政士、不動產經紀人', alumniOf: [{ '@type': 'CollegeOrUniversity', name: '慈濟大學' }, { '@type': 'CollegeOrUniversity', name: '高雄醫學大學' }, { '@type': 'CollegeOrUniversity', name: '逢甲大學' }], knowsAbout: ['遺產稅', '贈與稅', '財產傳承規劃'] },
   ],
   sameAs: ['https://www.facebook.com/chunhao.tsai1'],
 };
@@ -117,7 +117,7 @@ const extra = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
       headline: title,
       description,
       datePublished: article.publishedTime,
-      author: { '@type': 'Person', name: '蔡峻豪', jobTitle: '地政士' },
+      author: { '@type': 'Person', '@id': 'https://zoyoland.com/about/#tsai-chunhao', name: '蔡峻豪', jobTitle: '地政士' },
       publisher: { '@id': 'https://zoyoland.com/#organization' },
       mainEntityOfPage: canonical.href,
       articleSection: article.category,
