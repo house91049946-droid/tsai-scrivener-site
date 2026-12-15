@@ -19,7 +19,7 @@ lawRevisionCheck: 2026-11-28
 
 ## 先分兩種情況：貸自己的持分，還是貸整棟房子
 
-[民法第819條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=819)把這件事切成兩段規定：第1項說「各共有人，得自由處分其應有部分」；第2項說「共有物之處分、變更、及設定負擔，應得共有人全體之同意」。[🐙](https://mcp.lawoctopus.tw/s/law?n=%E6%B0%91%E6%B3%95&a=819)
+[民法第819條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=819)把這件事切成兩段規定：第1項說「各共有人，得自由處分其應有部分」；第2項說「共有物之處分、變更、及設定負擔，應得共有人全體之同意」。[🐙](https://lawoctopus.tw/law/%E6%B0%91%E6%B3%95-819)
 
 同一條法律，怎麼一邊說「自由」、一邊說「要全體同意」？關鍵在於拿去抵押的「標的」是什麼：
 
