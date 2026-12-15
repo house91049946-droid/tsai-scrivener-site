@@ -36,6 +36,7 @@ export async function GET() {
     "## 主要頁面",
     `- [服務項目](${site}/services/)：遺產稅、贈與稅、繼承登記、傳承規劃、房地合一稅、買賣過戶`,
     `- [稅費線上試算](${site}/tools/)：遺產稅、贈與稅、房地合一稅、土地增值稅`,
+    `- [法律八爪魚](${site}/lawoctopus/)：本所蔡峻豪地政士建置的免費判決、法規、函釋查詢（https://lawoctopus.tw/）`,
     `- [常見問題](${site}/faq/)`,
     `- [收費標準](${site}/fees/)`,
     `- [關於本所](${site}/about/)`,
