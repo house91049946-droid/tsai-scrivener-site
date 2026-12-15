@@ -143,3 +143,7 @@ lawRevisionCheck: 2026-09-14
 再決定出售的時機；還沒處理完遺產稅的部分，也可以先看
 [分期繳納與實物抵繳的申請方式](/posts/2026-08-29-estate-tax-cannot-pay-cash/)或用
 [遺產稅試算工具](/tools/estate-tax/)抓概算。
+
+## 延伸閱讀
+
+- [房地合一稅被補稅，打行政訴訟贏得了嗎？](https://lawoctopus.tw/topic-house-land-tax-litigation)：法律八爪魚統計房地合一稅行政判決的勝敗比例，以及繼承取得、成本認定等常見爭點。
