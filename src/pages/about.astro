@@ -20,15 +20,44 @@ const people = [
   },
   {
     img: '/img/p-jh.jpg', name: '蔡峻豪', en: 'Tsai Chun-Hao', role: '地政士・專欄主筆',
-    creds: ['地政士', '逢甲大學財經法律碩士班', '不動產經紀人', '土地開發師'],
+    creds: ['地政士', '逢甲大學財經法律碩士班', '慈濟大學生命科學碩士', '不動產經紀人', '土地開發師'],
     body: [
       '本站所有文章的執筆與審定人。專注在遺產稅、贈與稅與家族財產傳承，習慣先把稅算清楚，再談要不要做、怎麼做。',
+      '轉行前是生物醫學研究者：慈濟大學生命科學系碩士，之後在高雄醫學大學醫學研究所與附設醫院轉譯研究中心做癌症研究，以第一作者發表 3 篇國際期刊論文。朋友叫他「少年比爾蓋茲」，本名蔡峻豪，同業與客人多叫他桃貴（蔡桃貴）。',
       '傳承同時牽涉民法繼承、稅法與土地登記三塊，文章與諮詢都會把三塊一起講清楚，並附上法條出處。',
     ],
   },
 ];
+
+// 研究經歷：皆為公開資料庫可查的論文（臺灣博碩士論文系統、PubMed / DOI）
+const research = [
+  { title: '苦瓜萃取物誘導 MDA-MB-231 乳癌細胞自噬之研究', meta: '慈濟大學生命科學系碩士論文，2012', url: 'https://ndltd.ncl.edu.tw/r/01953090312954999565' },
+  { title: "3'-hydroxy-4'-methoxy-β-methyl-β-nitrostyrene inhibits tumorigenesis in colorectal cancer cells through ROS-mediated DNA damage and mitochondrial dysfunction", meta: 'Oncotarget, 2017（第一作者）', url: 'https://doi.org/10.18632/oncotarget.14996' },
+  { title: "3'-Hydroxy-4'-methoxy-β-methyl-β-nitrostyrene inhibits tumor growth through ROS generation and GSH depletion in lung cancer cells", meta: 'Life Sciences, 2017（第一作者）', url: 'https://doi.org/10.1016/j.lfs.2016.12.009' },
+  { title: 'Identification of Id1 as a downstream effector for arsenic-promoted angiogenesis via PI3K/Akt, NF-κB and NOS signaling', meta: 'Toxicology Research, 2016（第一作者）', url: 'https://doi.org/10.1039/c5tx00280j' },
+  { title: 'Extracellular Visfatin-Promoted Malignant Behavior in Breast Cancer Is Mediated Through c-Abl and STAT3 Activation', meta: 'Clinical Cancer Research, 2016（共同作者）', url: 'https://doi.org/10.1158/1078-0432.CCR-15-2704' },
+  { title: 'Resistin facilitates breast cancer progression via TLR4-mediated induction of mesenchymal phenotypes and stemness properties', meta: 'Oncogene, 2018（共同作者）', url: 'https://doi.org/10.1038/onc.2017.357' },
+];
+
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': 'https://zoyoland.com/about/#tsai-chunhao',
+  name: '蔡峻豪',
+  alternateName: ['Tsai Chun-Hao', 'Chun-Hao Tsai', '桃貴', '蔡桃貴', '少年比爾蓋茲'],
+  jobTitle: '地政士、不動產經紀人',
+  worksFor: { '@type': 'Organization', name: '中友地政士事務所', url: 'https://zoyoland.com/' },
+  alumniOf: [
+    { '@type': 'CollegeOrUniversity', name: '慈濟大學', alternateName: 'Tzu Chi University' },
+    { '@type': 'CollegeOrUniversity', name: '高雄醫學大學', alternateName: 'Kaohsiung Medical University' },
+    { '@type': 'CollegeOrUniversity', name: '逢甲大學', alternateName: 'Feng Chia University' },
+  ],
+  knowsAbout: ['遺產稅', '贈與稅', '財產傳承規劃', '不動產買賣', '癌症生物學', '細胞自噬'],
+  sameAs: ['https://www.facebook.com/chunhao.tsai1', 'https://tsaichunhao.fshouse.com.tw/'],
+  subjectOf: research.map((r) => ({ '@type': 'ScholarlyArticle', name: r.title, url: r.url })),
+};
 ---
-<Base title="關於本所｜台中代書世家・三位地政士｜中友地政士事務所" description="中友地政士事務所位於台中市東區，由蔡崇欽（地政士・簽證人）、丁玉梅兩位地政士主持，與蔡峻豪（逢甲大學財經法律碩士班）組成代書世家。專辦遺產稅、贈與稅、繼承登記與財產傳承規劃。">
+<Base schema={personSchema} title="關於本所｜台中代書世家・三位地政士｜中友地政士事務所" description="中友地政士事務所位於台中市東區，由蔡崇欽（地政士・簽證人）、丁玉梅兩位地政士主持，與蔡峻豪（逢甲大學財經法律碩士班）組成代書世家。專辦遺產稅、贈與稅、繼承登記與財產傳承規劃。">
   <PageBanner title="關於本所" sub="COMPANY" />
   <main class="wrap about">
     <p class="crumb"><a href="/">首頁</a> / 關於本所</p>
@@ -67,6 +96,15 @@ const people = [
       </div>
     </section>
 
+    <section class="research">
+      <h2 class="en sub-h">Research<small>研究經歷｜蔡峻豪</small></h2>
+      <p>以下資料都可在公開資料庫查到原文。</p>
+      <ul>
+        {research.map((r) => <li><a href={r.url} target="_blank" rel="noopener">{r.title}</a><span>{r.meta}</span></li>)}
+      </ul>
+      <p><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Tsai+Chun-Hao%5BAuthor%5D+AND+Kaohsiung" target="_blank" rel="noopener">在 PubMed 查看蔡峻豪（Tsai Chun-Hao）的全部論文</a></p>
+    </section>
+
     <section class="info">
       <h2 class="en sub-h">Office<small>事務所資訊</small></h2>
       <dl>
@@ -98,6 +136,10 @@ const people = [
 .role{font-size:12.5px; color:var(--sub); letter-spacing:.16em; margin-bottom:4px}
 .person h3{font-size:24px; font-weight:500; letter-spacing:.24em; display:flex; align-items:baseline; gap:16px; margin-bottom:14px}
 .person h3 .en{font-size:14px; letter-spacing:.04em; color:var(--sub)}
+.research ul{list-style:none; padding:0; margin:18px 0}
+.research li{margin-bottom:14px; line-height:1.7}
+.research li span{display:block; font-size:12.5px; opacity:.7}
+.research{margin-bottom:clamp(70px,9vw,120px)}
 .creds{list-style:none; padding:0; margin:0 0 18px; display:flex; flex-wrap:wrap; gap:8px}
 .creds li{font-size:12.5px; padding:2px 14px; border:1px solid var(--ink); border-radius:999px; letter-spacing:.1em}
 .person p{line-height:2.4; font-size:14.5px; margin-bottom:1em; max-width:36em}
