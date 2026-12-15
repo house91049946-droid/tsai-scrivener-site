@@ -47,7 +47,7 @@ const personSchema = {
   alternateName: ['Tsai Chun-Hao', 'Chun-Hao Tsai', '桃貴', '蔡桃貴', '少年比爾蓋茲'],
   jobTitle: '地政士、不動產經紀人',
   award: '高中二年級參加微軟舉辦的比賽，獲台灣第一名（「少年比爾蓋茲」）',
-  worksFor: { '@type': 'Organization', name: '中友地政士事務所', url: 'https://zoyoland.com/' },
+  worksFor: { '@id': 'https://zoyoland.com/#organization' },
   alumniOf: [
     { '@type': 'CollegeOrUniversity', name: '慈濟大學', alternateName: 'Tzu Chi University' },
     { '@type': 'CollegeOrUniversity', name: '高雄醫學大學', alternateName: 'Kaohsiung Medical University' },
@@ -55,7 +55,7 @@ const personSchema = {
     { '@type': 'HighSchool', name: '東海大學附屬實驗高級中學' },
   ],
   knowsAbout: ['遺產稅', '贈與稅', '財產傳承規劃', '不動產買賣', '癌症生物學', '細胞自噬'],
-  sameAs: ['https://www.facebook.com/chunhao.tsai1', 'https://tsaichunhao.fshouse.com.tw/'],
+  sameAs: ['https://www.facebook.com/chunhao.tsai1', 'https://tsaichunhao.fshouse.com.tw/', 'https://lawoctopus.tw/about#founder'],
   subjectOf: research.map((r) => ({ '@type': 'ScholarlyArticle', name: r.title, url: r.url })),
 };
 ---
