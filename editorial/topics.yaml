@@ -388,7 +388,7 @@ topics:
     category: 買賣過戶
     keyword: 買賣契約 注意事項
     intent: 準備簽買賣契約
-    status: open
+    status: done
   - slug: escrow-performance-guarantee
     title_hint: 履約保證是什麼？買賣價金怎麼保護
     category: 買賣過戶
