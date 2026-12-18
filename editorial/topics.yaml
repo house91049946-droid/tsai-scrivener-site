@@ -238,7 +238,7 @@ topics:
     category: 贈與節稅
     keyword: 共有物分割 贈與稅 差額
     intent: 協議分割價值不等，怕被認定贈與
-    status: open
+    status: done
   - slug: co-owned-house-mortgage
     title_hint: 共有房子能拿去貸款嗎？要幾個人同意
     category: 抵押設定
