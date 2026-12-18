@@ -316,7 +316,7 @@ topics:
     category: 繼承實務
     keyword: 未成年 繼承 特別代理人
     intent: 繼承人中有未成年子女
-    status: open
+    status: done
   - slug: dementia-heir-guardianship
     title_hint: 繼承人失智了，要先聲請監護宣告才能辦
     category: 繼承實務
