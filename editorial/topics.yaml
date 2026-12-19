@@ -364,7 +364,7 @@ topics:
     category: 繼承實務
     keyword: 無人繼承 遺產管理人
     intent: 親人過世後找不到繼承人或債權人要求償
-    status: open
+    status: done
   - slug: special-gift-collation
     title_hint: 生前給過房子或錢，分遺產時要扣回來（歸扣）
     category: 繼承實務
