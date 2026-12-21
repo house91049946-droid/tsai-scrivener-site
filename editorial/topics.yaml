@@ -370,7 +370,7 @@ topics:
     category: 繼承實務
     keyword: 歸扣 特種贈與
     intent: 有兄弟姊妹生前拿過較多財產
-    status: open
+    status: done
   - slug: cohabiting-partner-protection
     title_hint: 同居人沒有繼承權，怎麼提早保障對方
     category: 繼承實務
