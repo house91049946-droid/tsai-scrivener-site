@@ -425,3 +425,245 @@ topics:
     keyword: 袋地通行權
     intent: 買到或繼承到沒有聯外道路的土地
     status: done
+
+  # 2026-12-21 業主同意補 40 題，分散五類，避免同主題連發
+  - slug: will-executor-role
+    title_hint: 遺囑執行人要做什麼？沒指定時誰來辦
+    category: 繼承實務
+    keyword: 遺囑執行人
+    intent: 遺囑沒寫執行人或執行人不肯辦，想知道誰能出面處理遺產
+    status: open
+  - slug: disinheritance-1145
+    title_hint: 子女不孝能不能剝奪繼承權？民法1145條的五種情形
+    category: 繼承實務
+    keyword: 喪失繼承權 不孝
+    intent: 長輩想讓不孝子女分不到遺產，想知道法律上做得到嗎
+    status: open
+  - slug: estate-before-division-rent
+    title_hint: 遺產還沒分割前，房子的租金歸誰
+    category: 繼承實務
+    keyword: 遺產 租金 分配
+    intent: 繼承的房子有出租，分割前租金怎麼分、誰能收
+    status: open
+  - slug: posthumous-child-inheritance
+    title_hint: 遺腹子有沒有繼承權？胎兒的應繼分怎麼保留
+    category: 繼承實務
+    keyword: 胎兒 繼承權
+    intent: 家人過世時配偶懷孕，想知道胎兒能否繼承、遺產怎麼先保留
+    status: open
+  - slug: will-with-house-for-one-child
+    title_hint: 遺囑把房子指定給一個小孩，登記要怎麼辦
+    category: 繼承實務
+    keyword: 遺囑 繼承登記
+    intent: 有遺囑指定房子給特定子女，想知道登記流程與要附的文件
+    status: open
+  - slug: inheritance-registration-cost
+    title_hint: 繼承登記要花多少錢？規費、代書費、稅一次算
+    category: 繼承實務
+    keyword: 繼承登記 費用
+    intent: 準備辦繼承登記，想先抓總費用
+    status: open
+  - slug: half-sibling-inheritance
+    title_hint: 同父異母的兄弟姊妹能分遺產嗎
+    category: 繼承實務
+    keyword: 同父異母 繼承
+    intent: 家族有再婚，想知道半血緣手足的繼承順位與比例
+    status: open
+  - slug: reserved-portion-claim-deadline
+    title_hint: 特留分被侵害要在多久內主張？過了就拿不回來
+    category: 繼承實務
+    keyword: 特留分 扣減 時效
+    intent: 發現遺囑讓自己分得太少，想知道主張期限
+    status: open
+  - slug: estate-safe-deposit-box
+    title_hint: 長輩的銀行保險箱怎麼開？繼承人要準備什麼
+    category: 繼承實務
+    keyword: 保險箱 繼承
+    intent: 家人過世留下銀行保險箱，想知道開箱流程
+    status: open
+  - slug: foreign-will-taiwan-property
+    title_hint: 在國外立的遺囑，能辦台灣的房子繼承嗎
+    category: 繼承實務
+    keyword: 國外遺囑 台灣不動產
+    intent: 被繼承人在國外立遺囑，想用來辦台灣不動產繼承
+    status: open
+  - slug: house-defect-after-purchase
+    title_hint: 買到漏水屋、海砂屋怎麼辦？瑕疵擔保的期限
+    category: 買賣過戶
+    keyword: 漏水 瑕疵擔保
+    intent: 交屋後發現房子有瑕疵，想知道能否解約或減價
+    status: open
+  - slug: deposit-forfeit-rules
+    title_hint: 簽約後反悔，訂金、斡旋金會被沒收嗎
+    category: 買賣過戶
+    keyword: 斡旋金 訂金 違約
+    intent: 下斡旋或付訂後想反悔，擔心被沒收
+    status: open
+  - slug: buy-house-with-tenant
+    title_hint: 買到有租約的房子，房客可以不搬嗎？買賣不破租賃
+    category: 買賣過戶
+    keyword: 買賣不破租賃
+    intent: 想買的房子有人在租，擔心交屋後房客不走
+    status: open
+  - slug: pre-sale-house-transfer-rules
+    title_hint: 預售屋換約轉售新制：哪些情況不能轉
+    category: 買賣過戶
+    keyword: 預售屋 換約 限制
+    intent: 買了預售屋想轉手，想知道新制限制
+    status: open
+  - slug: parking-space-separate-sale
+    title_hint: 車位可以單獨賣嗎？法定、自行、獎勵車位差在哪
+    category: 買賣過戶
+    keyword: 車位 單獨買賣
+    intent: 想單獨買賣車位，不確定能不能過戶
+    status: open
+  - slug: illegal-addition-buying-risk
+    title_hint: 買到有頂加、增建的房子，風險在哪
+    category: 買賣過戶
+    keyword: 頂樓加蓋 買賣
+    intent: 看到便宜的頂加或增建物件，想知道法律風險
+    status: open
+  - slug: power-of-attorney-sale
+    title_hint: 屋主人不在台灣，可以授權別人賣房嗎
+    category: 買賣過戶
+    keyword: 授權書 賣房
+    intent: 屋主在國外，想委託親友代為出售過戶
+    status: open
+  - slug: actual-price-registration-penalty
+    title_hint: 實價登錄沒報或報錯會怎樣？罰則與更正
+    category: 買賣過戶
+    keyword: 實價登錄 罰款
+    intent: 買賣成交後擔心實價登錄申報錯誤被罰
+    status: open
+  - slug: seizure-before-transfer
+    title_hint: 賣方房子被查封，已簽約的買方怎麼辦
+    category: 買賣過戶
+    keyword: 查封 買賣 過戶
+    intent: 簽約後才發現房子被查封或假扣押
+    status: open
+  - slug: gift-to-grandchild
+    title_hint: 房子贈與孫子，稅金跟給兒子一樣嗎
+    category: 贈與節稅
+    keyword: 贈與 孫子 稅
+    intent: 祖父母想把房產直接給孫子
+    status: open
+  - slug: spouse-gift-tax-free
+    title_hint: 夫妻之間贈與房子真的免稅？土增稅、契稅要注意
+    category: 贈與節稅
+    keyword: 夫妻贈與 免稅
+    intent: 想把房子過給配偶，不確定哪些稅免、哪些要繳
+    status: open
+  - slug: gift-then-revoke
+    title_hint: 房子贈與給子女後能要回來嗎？撤銷贈與的條件
+    category: 贈與節稅
+    keyword: 撤銷贈與 子女
+    intent: 把房子給了子女後關係變差，想拿回來
+    status: open
+  - slug: parents-pay-down-payment
+    title_hint: 父母幫忙付頭期款，算不算贈與
+    category: 贈與節稅
+    keyword: 父母出頭期款 贈與稅
+    intent: 子女買房父母資助頭期款，擔心被課贈與稅
+    status: open
+  - slug: gift-with-mortgage-burden
+    title_hint: 附負擔贈與：連同房貸一起過戶，稅怎麼算
+    category: 贈與節稅
+    keyword: 附負擔贈與 房貸
+    intent: 想把有房貸的房子贈與子女，由子女接手還款
+    status: open
+  - slug: land-gift-value-basis
+    title_hint: 贈與土地用公告現值算，為什麼還可能多繳稅
+    category: 贈與節稅
+    keyword: 贈與 公告現值
+    intent: 想贈與土地，弄清楚贈與價值怎麼認定
+    status: open
+  - slug: gift-tax-filing-deadline
+    title_hint: 贈與稅什麼時候要申報？沒報的罰則
+    category: 贈與節稅
+    keyword: 贈與稅 申報期限
+    intent: 已經贈與了，不確定要不要報、何時報
+    status: open
+  - slug: house-tax-self-use-rate
+    title_hint: 房屋稅自住稅率怎麼申請？全國3戶的新規定
+    category: 稅務
+    keyword: 房屋稅 自住 稅率
+    intent: 想申請房屋稅自住優惠，了解囤房稅新制
+    status: open
+  - slug: land-value-tax-self-use
+    title_hint: 地價稅自用住宅2‰怎麼申請？9月22日前要做
+    category: 稅務
+    keyword: 地價稅 自用住宅
+    intent: 收到地價稅單才發現沒用優惠稅率
+    status: open
+  - slug: property-integration-tax-inherited
+    title_hint: 繼承的房子賣掉，房地合一稅怎麼算持有期
+    category: 稅務
+    keyword: 繼承 房地合一 持有期間
+    intent: 想賣繼承來的房子，擔心持有期太短稅率高
+    status: open
+  - slug: rent-income-tax
+    title_hint: 房子出租的租金要報稅嗎？必要費用43%怎麼扣
+    category: 稅務
+    keyword: 租金所得 報稅
+    intent: 有房子在出租，想知道綜所稅怎麼報
+    status: open
+  - slug: estate-tax-overseas-assets
+    title_hint: 國外財產要不要報遺產稅
+    category: 稅務
+    keyword: 國外財產 遺產稅
+    intent: 被繼承人在國外有存款或房產，不確定要不要申報
+    status: open
+  - slug: land-value-increment-tax-calc
+    title_hint: 土地增值稅怎麼算？一張表看懂稅率級距
+    category: 稅務
+    keyword: 土地增值稅 計算
+    intent: 賣地前想先估算土增稅
+    status: open
+  - slug: deed-tax-who-pays
+    title_hint: 契稅誰繳、怎麼算？買賣、贈與、分割差在哪
+    category: 稅務
+    keyword: 契稅 計算
+    intent: 過戶前想知道契稅金額與負擔方
+    status: open
+  - slug: tax-arrears-block-transfer
+    title_hint: 欠稅的房子不能過戶？欠稅限制與解除
+    category: 稅務
+    keyword: 欠稅 禁止處分
+    intent: 房子因欠稅被限制，想知道怎麼解除再過戶
+    status: open
+  - slug: maximum-mortgage-explained
+    title_hint: 最高限額抵押權是什麼？房貸還清了為什麼還在
+    category: 抵押設定
+    keyword: 最高限額抵押權
+    intent: 房貸繳完，謄本上還有抵押權
+    status: open
+  - slug: second-mortgage-risk
+    title_hint: 二胎房貸怎麼設定？順位與風險
+    category: 抵押設定
+    keyword: 二胎 抵押 順位
+    intent: 想用房子再借一筆錢，了解第二順位抵押
+    status: open
+  - slug: mortgage-on-inherited-house
+    title_hint: 繼承的房子還有房貸，銀行會要繼承人還嗎
+    category: 抵押設定
+    keyword: 繼承 房貸 抵押
+    intent: 繼承到有房貸的房子，想知道怎麼處理
+    status: open
+  - slug: mortgage-statute-limitation
+    title_hint: 抵押權擔保的債權時效過了，抵押權還在嗎
+    category: 抵押設定
+    keyword: 抵押權 時效 塗銷
+    intent: 發現謄本上有幾十年前的抵押權
+    status: open
+  - slug: mortgage-for-relatives-loan
+    title_hint: 借錢給親戚，用房子設定抵押要注意什麼
+    category: 抵押設定
+    keyword: 親友借款 抵押設定
+    intent: 借錢給親友想要擔保
+    status: open
+  - slug: auction-of-mortgaged-property
+    title_hint: 抵押物被法拍，房客、共有人會怎樣
+    category: 抵押設定
+    keyword: 法拍 抵押 房客
+    intent: 抵押房子進入拍賣，想知道對其他人的影響
+    status: open
