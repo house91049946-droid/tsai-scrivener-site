@@ -376,7 +376,7 @@ topics:
     category: 繼承實務
     keyword: 同居人 繼承權
     intent: 未婚伴侶想保障另一半
-    status: open
+    status: done
   - slug: multi-generation-unregistered-land
     title_hint: 祖父的土地一直沒辦繼承，現在怎麼處理
     category: 繼承實務
