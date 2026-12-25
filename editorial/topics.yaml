@@ -382,7 +382,7 @@ topics:
     category: 繼承實務
     keyword: 多代繼承 未辦繼承登記
     intent: 家族土地好幾代沒辦登記
-    status: open
+    status: done
   - slug: sale-contract-key-clauses
     title_hint: 房屋買賣契約一定要看的10個條款
     category: 買賣過戶
