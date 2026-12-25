@@ -1,0 +1,144 @@
+---
+// src/pages/sell-inherited-house.astro — 繼承、共有的房子要賣：從算稅、登記到委託出售
+// 仲介廣告須註明經紀業名稱（不動產經紀業管理條例第 21 條），本頁提到售屋一律寫「富盛地產有限公司」。
+import Base from '../layouts/Base.astro';
+import PageBanner from '../components/PageBanner.astro';
+
+const law = (p: string, n: string) => `https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=${p}&flno=${n}`;
+
+const steps = [
+  { n: '01', when: '過世後 6 個月內', where: '國稅局', h: '申報遺產稅，拿到證明書',
+    p: '就算不用繳稅，也要拿到免稅證明書。沒有繳清或免稅證明，地政事務所不能辦移轉登記，房子就賣不了。',
+    law: [['遺產及贈與稅法第 23 條', law('G0340072', '23')], ['第 42 條', law('G0340072', '42')]], img: '/photo/svc-estate.webp' },
+  { n: '02', when: '過世後 6 個月內', where: '地政事務所', h: '辦繼承登記，房子先改到繼承人名下',
+    p: '繼承的房子要先登記，才能處分。先談好買方沒關係，但過戶之前一定要完成這一步。逾期每個月罰 1 倍登記費，最多 20 倍。',
+    law: [['民法第 759 條', law('B0000001', '759')], ['土地法第 73 條', law('D0060001', '73')]], img: '/photo/svc-inherit.webp' },
+  { n: '03', when: '開價之前', where: '家人之間', h: '談好誰要賣、錢怎麼分',
+    p: '遺產分割前，房子是全體繼承人公同共有。全部的人同意最單純。談不攏時，土地法第 34 條之 1 規定人數和持分都過半，或持分合計超過三分之二，就可以處分整間房子，但要先書面通知其他共有人。',
+    law: [['民法第 1151 條', law('B0000001', '1151')], ['土地法第 34 條之 1', law('D0060001', '34-1')]], img: '/photo/svc-plan.webp' },
+  { n: '04', when: '開價之前', where: '我們幫你算', h: '先算稅，知道實拿多少',
+    p: '同樣賣 1,000 萬，長輩哪一年買的、有沒有自住，繳的稅可以差很多。先算好實拿金額，開價和分錢才有依據。',
+    law: [['所得稅法第 14 條之 4', law('G0340003', '14-4')]], img: '/photo/svc-ptax.webp' },
+  { n: '05', when: '準備好之後', where: '你選的仲介，或自己賣', h: '委託出售、簽約、過戶',
+    p: '要找哪一家仲介由你決定。簽約後報稅、繳稅、送件過戶。適用房地合一稅的，賣方在過戶登記隔天起 30 天內要申報，沒賺錢也要報；適用舊制的，隔年 5 月併入綜合所得稅申報。',
+    law: [['所得稅法第 14 條之 5', law('G0340003', '14-5')]], img: '/photo/svc-transfer.webp' },
+];
+
+const taxes = [
+  ['長輩 104 年底以前取得，你 105 年以後繼承', '原則上走舊制，只有房屋的交易所得併入綜合所得稅。符合房地合一自住優惠時，也可以選新制申報。'],
+  ['長輩 105 年以後取得，你繼承', '走房地合一稅。持有期間可以加上長輩持有的時間，超過 10 年稅率 15%。'],
+  ['取得成本怎麼算', '房地合一稅用繼承時的房屋評定現值和公告土地現值，按物價指數調整，不是用當年的買價，也不是市價。'],
+  ['自住優惠', '設籍並居住連續滿 6 年等條件都符合，所得 400 萬元以內免稅，超過部分 10%。長輩的期間可以合併計算。'],
+];
+
+const faqs = [
+  ['繼承的房子還沒過戶，可以先賣嗎？', '可以先找仲介估價、談買方，但要完成繼承登記才能過戶給買方。民法第 759 條規定，因繼承取得的不動產要先登記才能處分。'],
+  ['兄弟姊妹有人不同意，房子賣得掉嗎？', '不一定要全部同意。依土地法第 34 條之 1，同意的共有人人數和持分都過半，或持分合計超過三分之二，就可以處分整間房子。但要先書面通知不同意的人，並把他應得的錢付給他或依法提存。'],
+  ['剛繼承就賣，會被課 45% 的稅嗎？', '不一定。持有期間可以加上被繼承人的持有時間。如果長輩在 104 年底以前就取得，原則上適用舊制，不是房地合一稅。'],
+  ['繼承的房子要賣，應該先找代書還是仲介？', '建議先找代書確認三件事：登記辦好了沒、誰有權賣、稅要繳多少。這三件事會影響開價和簽約時間，弄清楚再委託仲介，比較不會簽了約卻過不了戶。'],
+  ['找你們辦繼承，房子一定要委託你們賣嗎？', '不用。只辦繼承登記、只算稅都可以，要找哪一家仲介由你決定。'],
+];
+
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  { '@context': 'https://schema.org', '@type': 'Service', name: '繼承、共有房屋出售前的登記與稅務處理',
+    provider: { '@id': 'https://zoyoland.com/#organization' }, areaServed: { '@type': 'City', name: '臺中市' },
+    url: 'https://zoyoland.com/sell-inherited-house/' },
+];
+---
+<Base title="台中繼承、共有的房子要賣？先辦登記再算稅｜中友地政士事務所"
+  description="繼承或兄弟姊妹共有的房子要賣，先辦遺產稅和繼承登記、確認誰有權賣、算好稅後實拿，再委託出售。台中地政士蔡峻豪整理 5 個步驟與常見問題，附法條連結。"
+  schema={schema}>
+  <PageBanner title="繼承的房子要賣" sub="SELLING" img="/photo/svc-plan.webp" />
+  <main class="wrap guide">
+    <p class="crumb"><a href="/">首頁</a> / <a href="/services/">服務項目</a> / 繼承、共有的房子要賣</p>
+    <h1 class="page-title">繼承、共有的房子要賣，先做這 5 件事</h1>
+    <p class="lead">繼承的房子不能直接賣，要先<b>報遺產稅</b>、<b>辦繼承登記</b>。多人共有的話，還要先確認<b>誰有權賣</b>、<b>錢怎麼分</b>。這些弄清楚，再談開價。</p>
+
+    <ol class="steps">
+      {steps.map((s) => (
+        <li class="step reveal">
+          <span class="ph"><img src={s.img} alt="" width="800" height="600" loading="lazy" /></span>
+          <div class="tx">
+            <span class="no en">STEP {s.n}</span>
+            <h2>{s.h}</h2>
+            <p class="meta"><span>⏱ {s.when}</span><span>📍 {s.where}</span></p>
+            <p>{s.p}</p>
+            <p class="law">依據：{s.law.map(([n, u], i) => <>{i > 0 && '、'}<a href={u} target="_blank" rel="noopener">{n}</a></>)}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <section class="grp">
+      <h2>賣繼承的房子，稅怎麼看</h2>
+      <table><tbody>{taxes.map(([a, b]) => <tr><td>{a}</td><td class="v">{b}</td></tr>)}</tbody></table>
+      <p class="note">新舊制的分界依<a href="https://mcp.lawoctopus.tw/s/ddba6b21d97" target="_blank" rel="noopener">財政部 104 年 8 月 19 日台財稅字第 10404620870 號令</a>。另外還有土地增值稅，可以先用<a href="/tools/property-tax/">房地合一稅試算</a>、<a href="/tools/land-tax/">土地增值稅試算</a>抓概算。</p>
+    </section>
+
+    <section class="grp who">
+      <h2>從登記到賣掉，可以找同一個人問</h2>
+      <p>蔡峻豪（桃貴）是中友地政士事務所的地政士，也是富盛地產有限公司的店長。繼承登記、稅務由中友地政士事務所辦理；如果要委託賣房，由富盛地產有限公司承辦，兩邊分開簽約、分開報價。</p>
+      <p>只辦登記、只算稅都可以，不用委託我們賣房。</p>
+    </section>
+
+    <section class="grp faq">
+      <h2>常見問題</h2>
+      {faqs.map(([q, a], i) => <details open={i === 0}><summary>{q}</summary><p>{a}</p></details>)}
+    </section>
+
+    <div class="cta">
+      <b>不確定房子現在能不能賣？</b>
+      <p>告訴我們房子在哪一區、登記在誰名下、有幾位繼承人，先幫你看缺哪一步。初步諮詢不收費。</p>
+      <div class="btns"><a class="btn line" href="https://line.me/R/ti/p/%400955377283" target="_blank" rel="noopener">LINE 詢問</a><a class="btn outline" href="tel:+886422130321">撥打 04-2213-0321</a></div>
+    </div>
+    <p class="note">本頁為一般性說明，非個案法律或稅務意見，依 2026 年 12 月現行規定整理，稅額以稽徵機關核定為準。延伸閱讀：<a href="/posts/2026-09-14-property-tax-holding-period/">剛繼承就賣，房地合一稅怎麼算</a>、<a href="/posts/2026-11-21-land-law-34-1-sale/">土地法 34 條之 1 的三個誤解</a>、<a href="/posts/2026-12-13-heir-refuses-to-sign/">有繼承人不肯簽名怎麼辦</a>、<a href="/guides/inheritance-registration/">自己辦繼承登記</a>。</p>
+  </main>
+</Base>
+<style>
+.guide{max-width:900px; padding-bottom:30px}
+.lead{color:var(--sub); margin-bottom:28px}
+.lead b{color:var(--ink)}
+.clock{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:40px}
+.clock div{background:var(--grey); border-radius:var(--radius); padding:14px 8px; text-align:center; display:grid; gap:2px}
+.clock .k{font-size:22px; font-weight:700; color:var(--blue)}
+.clock span:last-child{font-size:13px; color:var(--sub)}
+.steps{list-style:none; padding:0; margin:0 0 44px; display:grid; gap:36px}
+.step{display:grid; grid-template-columns:280px 1fr; gap:28px; align-items:start}
+.step .ph{overflow:hidden; aspect-ratio:4/3; border-radius:var(--radius); background:var(--grey)}
+.step img{width:100%; height:100%; object-fit:cover}
+.no{font-size:13px; color:var(--blue); letter-spacing:.12em}
+.step h2{font-size:20px; font-weight:700; margin:4px 0 8px}
+.meta{display:flex; gap:16px; flex-wrap:wrap; font-size:13.5px; color:var(--sub); margin:0 0 8px}
+.step p{margin:0 0 8px; line-height:2}
+.law{font-size:13px; color:var(--sub)}
+.law a, .note a{color:var(--blue)}
+.grp{margin-bottom:36px}
+.grp h2{font-size:18px; color:var(--blue); letter-spacing:.1em; margin-bottom:10px; padding-bottom:8px; border-bottom:2px solid var(--blue)}
+table{width:100%; border-collapse:collapse; font-size:15px}
+th{text-align:left; font-size:13px; color:var(--sub); padding:8px 10px; border-bottom:1px solid var(--line)}
+td{padding:12px 10px; border-bottom:1px solid var(--line); vertical-align:top}
+td.sub{font-size:13.5px; color:var(--sub)}
+td.v{color:var(--ink)}
+label{display:flex; gap:8px; align-items:flex-start; cursor:pointer}
+input[type=checkbox]{margin-top:5px; accent-color:var(--blue)}
+.note{font-size:13.5px; color:var(--sub); margin-top:12px}
+.warn{background:var(--grey); border-radius:var(--radius); padding:22px 26px}
+.warn h2{border:0; padding:0}
+.warn ul{margin:0 0 10px; padding-left:20px; line-height:2}
+.cta{background:var(--grey); border-radius:var(--radius); padding:28px; text-align:center; margin-bottom:16px}
+.cta b{font-size:18px; color:var(--ink)}
+.cta p{color:var(--sub); margin:6px 0 16px}
+.btns{display:flex; gap:12px; justify-content:center; flex-wrap:wrap}
+@media (max-width:700px){
+  .clock{grid-template-columns:repeat(2,1fr)}
+  .step{grid-template-columns:1fr; gap:14px}
+  th:nth-child(3), td.sub{display:none}
+}
+.who{border:1px solid var(--line); border-radius:var(--radius); padding:22px 26px}
+.who p{line-height:2; margin:0 0 8px}
+.faq details{border-bottom:1px solid var(--line); padding:14px 0}
+.faq summary{cursor:pointer; font-weight:700}
+.faq details p{line-height:2; margin:10px 0 0}
+</style>

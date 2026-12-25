@@ -146,4 +146,5 @@ lawRevisionCheck: 2026-09-14
 
 ## 延伸閱讀
 
+- [繼承、共有的房子要賣，先做這 5 件事](/sell-inherited-house/)：從遺產稅、登記到委託出售的順序。
 - [房地合一稅被補稅，打行政訴訟贏得了嗎？](https://lawoctopus.tw/topic-house-land-tax-litigation)：法律八爪魚統計房地合一稅行政判決的勝敗比例，以及繼承取得、成本認定等常見爭點。
