@@ -432,7 +432,7 @@ topics:
     category: 繼承實務
     keyword: 遺囑執行人
     intent: 遺囑沒寫執行人或執行人不肯辦，想知道誰能出面處理遺產
-    status: open
+    status: done
   - slug: disinheritance-1145
     title_hint: 子女不孝能不能剝奪繼承權？民法1145條的五種情形
     category: 繼承實務
