@@ -450,7 +450,7 @@ topics:
     category: 繼承實務
     keyword: 胎兒 繼承權
     intent: 家人過世時配偶懷孕，想知道胎兒能否繼承、遺產怎麼先保留
-    status: open
+    status: done
   - slug: will-with-house-for-one-child
     title_hint: 遺囑把房子指定給一個小孩，登記要怎麼辦
     category: 繼承實務
