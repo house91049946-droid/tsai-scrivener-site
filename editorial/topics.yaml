@@ -444,7 +444,7 @@ topics:
     category: 繼承實務
     keyword: 遺產 租金 分配
     intent: 繼承的房子有出租，分割前租金怎麼分、誰能收
-    status: open
+    status: done
   - slug: posthumous-child-inheritance
     title_hint: 遺腹子有沒有繼承權？胎兒的應繼分怎麼保留
     category: 繼承實務
