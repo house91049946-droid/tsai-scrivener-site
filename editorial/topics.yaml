@@ -492,7 +492,7 @@ topics:
     category: 買賣過戶
     keyword: 漏水 瑕疵擔保
     intent: 交屋後發現房子有瑕疵，想知道能否解約或減價
-    status: open
+    status: done
   - slug: deposit-forfeit-rules
     title_hint: 簽約後反悔，訂金、斡旋金會被沒收嗎
     category: 買賣過戶
