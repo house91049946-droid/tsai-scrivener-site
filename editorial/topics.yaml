@@ -498,7 +498,7 @@ topics:
     category: 買賣過戶
     keyword: 斡旋金 訂金 違約
     intent: 下斡旋或付訂後想反悔，擔心被沒收
-    status: open
+    status: done
   - slug: buy-house-with-tenant
     title_hint: 買到有租約的房子，房客可以不搬嗎？買賣不破租賃
     category: 買賣過戶
