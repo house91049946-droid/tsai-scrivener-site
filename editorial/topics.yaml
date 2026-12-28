@@ -438,7 +438,7 @@ topics:
     category: 繼承實務
     keyword: 喪失繼承權 不孝
     intent: 長輩想讓不孝子女分不到遺產，想知道法律上做得到嗎
-    status: open
+    status: done
   - slug: estate-before-division-rent
     title_hint: 遺產還沒分割前，房子的租金歸誰
     category: 繼承實務
