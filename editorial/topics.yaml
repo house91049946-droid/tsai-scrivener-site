@@ -510,7 +510,7 @@ topics:
     category: 買賣過戶
     keyword: 預售屋 換約 限制
     intent: 買了預售屋想轉手，想知道新制限制
-    status: open
+    status: done
   - slug: parking-space-separate-sale
     title_hint: 車位可以單獨賣嗎？法定、自行、獎勵車位差在哪
     category: 買賣過戶
