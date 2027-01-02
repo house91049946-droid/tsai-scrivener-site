@@ -462,7 +462,7 @@ topics:
     category: 繼承實務
     keyword: 繼承登記 費用
     intent: 準備辦繼承登記，想先抓總費用
-    status: open
+    status: done
   - slug: half-sibling-inheritance
     title_hint: 同父異母的兄弟姊妹能分遺產嗎
     category: 繼承實務
