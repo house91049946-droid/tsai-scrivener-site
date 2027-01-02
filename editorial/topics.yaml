@@ -522,7 +522,7 @@ topics:
     category: 買賣過戶
     keyword: 頂樓加蓋 買賣
     intent: 看到便宜的頂加或增建物件，想知道法律風險
-    status: open
+    status: done
   - slug: power-of-attorney-sale
     title_hint: 屋主人不在台灣，可以授權別人賣房嗎
     category: 買賣過戶
