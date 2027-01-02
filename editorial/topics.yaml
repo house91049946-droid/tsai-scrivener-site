@@ -456,7 +456,7 @@ topics:
     category: 繼承實務
     keyword: 遺囑 繼承登記
     intent: 有遺囑指定房子給特定子女，想知道登記流程與要附的文件
-    status: open
+    status: done
   - slug: inheritance-registration-cost
     title_hint: 繼承登記要花多少錢？規費、代書費、稅一次算
     category: 繼承實務
