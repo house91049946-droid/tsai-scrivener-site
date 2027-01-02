@@ -516,7 +516,7 @@ topics:
     category: 買賣過戶
     keyword: 車位 單獨買賣
     intent: 想單獨買賣車位，不確定能不能過戶
-    status: open
+    status: done
   - slug: illegal-addition-buying-risk
     title_hint: 買到有頂加、增建的房子，風險在哪
     category: 買賣過戶
